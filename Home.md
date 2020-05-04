@@ -2,7 +2,13 @@
 
 ***
 
-Power system analysis software Elplek  ( short circuit and load flow, freeware )
+Also other programs can be downloaded:
+[induction motor data](https://web.archive.org/web/20190415231418/http://pp.kpnet.fi/ijl/prog.htm), k0-calculator, [differential protection calculator](https://web.archive.org/web/20190425043544/http://pp.kpnet.fi/ijl/matrix.htm), spreadsheet for equivalencies (courtesy Jorge Cardenas).
+See the links or bottom of page for more information. Additionally, the program Elplek contains calculators for summing transmission lines, for parameters of shunt capacitors, and for parameters in the per-unit notation 
+
+***
+
+**Power system analysis software Elplek  ( short circuit and load flow, freeware )**
 Calculates all currents in a network in the case of different faults
 (three phase fault, line to line fault, line to earth fault, line to line to earth fault).
 The initial short circuit currents Ik" can be calculated either using the
